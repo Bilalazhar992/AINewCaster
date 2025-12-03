@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+langchain-google-genai
+langchain-core
+firecrawl-py
+elevenlabs
+gTTS
+aiolimiter
+tenacity
+requests
+beautifulsoup4
+lxml
